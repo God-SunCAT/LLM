@@ -66,9 +66,9 @@ LLM2 示例：
 
 ---
 
-![LLM](.\2025-08-16-LLM.jpg)
-![Train loss](.\2025-08-23.png)
-![Val loss](.\2025-08-23-1.png)
+![LLM](./2025-08-16-LLM.jpg)
+![Train loss](./2025-08-23.png)
+![Val loss](./2025-08-23-1.png)
 
 ---
 
